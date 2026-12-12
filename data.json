@@ -31,7 +31,7 @@
       "name": "Karangan Bunga Papan Selamat Ulang Tahun / Anniversary",
       "category": "Selamat & Ulang Tahun",
       "price": "Mulai Rp 450.000",
-      "description": "Desain cerah dan elegan dengan rangkaian bunga segar pilihan di bagian atas, samping, dan bawah untuk ucapan ulang tahun perusahaan maupun perorangan.",
+      "description": "Rangkaian papan bunga untuk ucapan Selamat Ulang Tahun",
       "image": "/assets/produk-selamat-ulangtahun-1.jpg",
       "badge": "Bisa Custom Desain",
       "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Selamat Ulang Tahun / Anniversary."
@@ -41,57 +41,52 @@
       "name": "Karangan Bunga Papan Turut Berduka Cita (Klasik)",
       "category": "Turut Berduka Cita",
       "price": "Mulai Rp 450.000",
-      "description": "Rangkaian bunga papan nuansa hitam dan kuning dengan bunga segar pilihan untuk menyampaikan rasa belasungkawa yang mendalam.",
+      "description": "Rangkaian papan bunga untuk ucapan Turut Berdukacita (Kuning-Hitam)",
       "image": "/assets/produk-turut-berdukacita-1.jpg",
       "badge": "Bisa Custom Desain",
-      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Klasik)."
+      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Kuning-Hitam)."
     },
     {
       "id": "karbung-dukacita-biru-hitam",
       "name": "Karangan Bunga Papan Turut Berduka Cita (Biru & Hitam)",
       "category": "Turut Berduka Cita",
       "price": "Mulai Rp 475.000",
-      "description": "Kombinasi warna biru dan hitam dengan 4 titik mahkota bunga segar di atas, kiri, kanan, dan bawah. Cocok untuk ucapan resmi instansi maupun keluarga.",
+      "description": "Rangkaian papan bunga untuk ucapan Turut Berdukacita (Biru-Hitam-Kuning)",
       "image": "/assets/produk-turut-berdukacita-2.jpg",
       "badge": "Bisa Custom Desain",
-      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Biru & Hitam)."
+      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Biru-Hitam-Kuning)."
     },
     {
       "id": "karbung-dukacita-kuning-biru",
       "name": "Karangan Bunga Papan Turut Berduka Cita (Kuning & Biru)",
       "category": "Turut Berduka Cita",
       "price": "Mulai Rp 475.000",
-      "description": "Tampilan tegas dan rapi dengan aksen floral di bagian mahkota atas dan bawah, siap kirim cepat ke rumah duka maupun kediaman.",
+      "description": "Rangkaian papan bunga untuk ucapan Turut Berdukacita (Hitam-Putih, Biru-Kuning)",
       "image": "/assets/produk-turut-berdukacita-3.jpg",
-      "badge": "Bisa Custom Desain",
-      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Kuning & Biru)."
+      "badge": "",
+      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Hitam-Putih, Biru-Kuning)."
     },
     {
       "id": "karbung-dukacita-ungu",
       "name": "Karangan Bunga Papan Turut Berduka Cita (Ungu & Putih)",
       "category": "Turut Berduka Cita",
       "price": "Mulai Rp 450.000",
-      "description": "Perpaduan warna ungu anggun dan tulisan putih bersih yang mudah terbaca dari kejauhan dengan rangkaian bunga segar pilihan.",
+      "description": "Rangkaian papan bunga untuk ucapan Turut Berdukacita (Kuning-Ungu-Putih)",
       "image": "/assets/produk-turut-berdukacita-4.jpg",
       "badge": "",
-      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Ungu & Putih)."
+      "whatsappMessage": "Halo Nonna Florist Jogja, saya ingin memesan Karangan Bunga Papan Turut Berduka Cita (Kuning-Ungu-Putih)."
     }
   ],
   "about": {
     "title": "Bunga untuk Setiap Cerita di Yogyakarta",
-    "description": "Nonna Florist Jogja melayani pembuatan dan pengiriman karangan bunga papan cepat di area Yogyakarta dan sekitarnya.\n\nMulai dari ucapan Grand Opening, Happy Wedding, Anniversary, Peresmian, Wisuda, hingga Turut Berduka Cita, setiap papan bunga dirangkai dengan teliti menggunakan bunga segar dan dikirim tepat waktu ke lokasi acara.",
+    "description": "Nonna Florist Jogja melayani pembuatan dan pengiriman karangan bunga papan cepat di area Yogyakarta dan sekitarnya.\n\nMulai dari ucapan Grand Opening, Happy Wedding, Anniversary, Peresmian, Wisuda, hingga Turut Berduka Cita, setiap papan bunga dirangkai dengan teliti dan rapi.",
     "image": "/assets/lokasi.jpg"
   },
   "features": [
     {
       "id": "feat-1",
-      "title": "Bunga Segar Pilihan",
-      "description": "Menggunakan bunga segar yang dirangkai langsung sebelum pengiriman agar tetap indah di lokasi acara."
-    },
-    {
-      "id": "feat-2",
-      "title": "Pengerjaan & Kirim Cepat",
-      "description": "Mendukung pemesanan cepat (Same-Day) untuk kebutuhan mendadak di area Yogyakarta dan sekitarnya."
+      "title": "Pengerjaan Rapi dan teliti",
+      "description": "Dikerjakan dengan rapi dan teliti."
     },
     {
       "id": "feat-3",
@@ -111,6 +106,9 @@
   },
   "testimonials": [
     {
+      "type": "text",
+      "image": "",
+      "rating": 5
     }
   ],
   "contact": {
